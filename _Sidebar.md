@@ -1,4 +1,5 @@
 **[1 - Getting started](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Getting-started)**  
 **[2 - Plain text email](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Plain-text-email)**  
 **[3 - HTML formatted email](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/HTML-formatted-email)**  
-**[4 - Email templates](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Email-templates)**
+**[4 - Email templates](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Email-templates)**  
+**[5 - Sending limits](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Sending-limits)**
