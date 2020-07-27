@@ -5,6 +5,6 @@
 **[3 - HTML formatted email](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/HTML-formatted-email)**  
 **[4 - Attachments](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Attachments)**  
 **[5 - Email templates](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Email-templates)**  
-**[6 - Sending limits](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Sending-limits)**  
-**[7 - Navigating folders]()**  
-**[8 - Bulk mail]()**
+**[6 - Sending limits](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Email-sending-limits)**  
+**[7 - Navigating folders](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Navigating-folders)**  
+**[8 - Bulk mail](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Bulk-mail)**
