@@ -1,5 +1,3 @@
-# Getting started
-
 This is a short section...
   
 - First, you must have [Microsoft Outlook](https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook) installed. 
