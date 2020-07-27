@@ -1,4 +1,5 @@
 ## Table of Contents
+
 **[1 - Getting started](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Getting-started)**  
 **[2 - Plain text email](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Plain-text-email)**  
 **[3 - HTML formatted email](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/HTML-formatted-email)**  
