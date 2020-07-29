@@ -76,7 +76,7 @@ image.PropertyAccessor.SetProperty("http://schemas.microsoft.com/mapi/proptag/0x
 Now that the CID has been changed, we can now update the `HTMLBody` of the message.
 
 ```python
-messsage.HTMLBody = html_body
+message.HTMLBody = html_body
 ```
 
 You are now ready to save or send your email, which has both an embedded image and an attached certificate.
