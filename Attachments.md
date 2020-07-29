@@ -64,6 +64,7 @@ html_body = """
     <div>
         <img src="cid:cake-img" width=50%>
     </div>
+    """
 ```
 
 Outlook will automatically generate a content id for the image, so we need to access and change that property with the property accessor to match what we've called it in our html template. You can read more about this on Microsoft's website. In order to access the content ID, we need to reference the _code_ associated with the content id. I've included it below so you do not need to look it up.
