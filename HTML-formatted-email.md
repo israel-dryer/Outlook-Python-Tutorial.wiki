@@ -1,7 +1,8 @@
 Plain text is nice, but using HTML formatting in your email can dramatically improve the look-and-feel of the email. Fortunately, out of everything we've covered so far, only one thing will change, and that is using the `HTMLBody` property instead of the `Body` property.
 
 ## Getting started
-Let's go ahead and start with a basic Happy Birthday email using what we learned from the last lesson. We'll go ahead an include a plain-text body just in case the user cannot display an HTML formatted version. This is always a safe practice. Additionally, setting the plain-text body will prevent the auto-signature from applying to the message, which is also a nice bonus if you don't want it in your message. You could also set the body to an empty string to achieve the same result.
+Let's go ahead and start with a basic Happy Birthday email using what we learned from the last lesson. 
+> Setting the plain-text body will prevent the auto-signature from applying to the message, which is also a nice bonus if you don't want it in your message. You could also set the body to an empty string to achieve the same result.
 
 ```python
 import win32com.client as client
@@ -13,7 +14,6 @@ message.CC = 'james.acaster@email.com'
 message.BCC = 'richard.ayoade@email.com'
 
 message.Subject = 'Happy Birthday"'
-message.Body = "Wishing you a very happy birthday!!"
 ```
 
 ## HTML Formatting
