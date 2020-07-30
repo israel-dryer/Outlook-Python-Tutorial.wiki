@@ -26,25 +26,25 @@ When you add an attachment in Outlook, you _must_ use the absolute path of the f
 We are going to attach _two_ files to this email.
 
 ```python
-img_path = pathlib.Path('birthday-cake.jpg')
+cake_path = pathlib.Path('birthday-cake.jpg')
 cert_path = pathlib.Path('certificate.jfif')
 ```
 
 The next step is to get the absolute path of the file. Because the `absolute` method returns a `WindowsPath` object, we need to wrap the result in `str` to convert it to a string.
 
 ```python
-img_path_absolute = str(img_path.absolute())
-cert_path_absolute = str(cert_path.absolute())
+cake_absolute = str(cake_path.absolute())
+cert_absolute = str(cert_path.absolute())
 ```
 
 Finally, we can use the `Add` method of the `Attachments` property to add this file to the email.
 
 ```python
 # add the birthday cake file
-image = message.Attachments.Add(img_path_absolute)
+image = message.Attachments.Add(cake_absolute)
 
 # add the certificate file
-message.Attachments.Add(cert_path_absolute)
+message.Attachments.Add(cert_absolute)
 ```
 
 Now both files are attached to the email
