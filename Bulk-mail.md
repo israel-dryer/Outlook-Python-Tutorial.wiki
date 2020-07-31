@@ -9,40 +9,32 @@ import csv
 from time import sleep
 import win32com.client as client
 
-# extract the distribution list
-with open('birthday_people.csv', newline='') as f:
+# open distribution list
+with open('people.csv', 'r', newline='') as f:
     reader = csv.reader(f)
     distro = [row for row in reader]
 
-html_template = """
-    <div>
-        <h1 style="font-family: 'Lucida Handwriting'; font-size: 56; font-weight: bold; color: #9eac9c;"> Happy Birthday!! </h1>
-        <span style="font-family: 'Lucida Sans'; font-size: 28; color: #8d395c;"> {}, wishing you all the best on your birthday!! </span>
-    </div><br>
-    <div>
-        <img src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/cute-birthday-instagram-captions-1584723902.jpg" width=50%>
-    </div>
-    """
+# chunk distribution list into blocks of 30
+chunks = [distro[x:x+30] for x in range(0, len(distro), 30)]
 
-# create outlook objects
+# create outlook instance
 outlook = client.Dispatch('Outlook.Application')
 
-for i, (name, email) in enumerate(distro):
-    # send emails in batches of 30 per minute
-    if (i+1) % 30 != 0:
-        # create the message
+# create template for message body
+template = "{}, please submit your time as soon as possible!"
+
+# iterate through chunks and send mail
+for chunk in chunks:
+    # iterate through each recipient in chunk and send mail
+    for name, email in chunk:
         message = outlook.CreateItem(0)
-
-        # set message parameters
         message.To = email
-        message.Subject = 'Happy Birthday!!'
-        message.HTMLBody = html_template.format(name)
-
-        # send the message
+        message.Subject = "Your time entry is past due!"
+        message.Body = template.format(name)
         message.Send()
-    else:
-        # wait for 1 minute before sending another batch of emails
-        sleep(60)
+
+    # wait 60 seconds before sending next chunk
+    sleep(60)
 ```
 
 Some of the skills that you've learned already are used in this example, such as [email templates](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Email-templates) and [html formatted emails](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/HTML-formatted-email).
