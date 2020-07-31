@@ -9,6 +9,9 @@ import csv
 from time import sleep
 import win32com.client as client
 
+# create template for message body
+template = "{}, please submit your time as soon as possible!"
+
 # open distribution list
 with open('people.csv', 'r', newline='') as f:
     reader = csv.reader(f)
@@ -19,9 +22,6 @@ chunks = [distro[x:x+30] for x in range(0, len(distro), 30)]
 
 # create outlook instance
 outlook = client.Dispatch('Outlook.Application')
-
-# create template for message body
-template = "{}, please submit your time as soon as possible!"
 
 # iterate through chunks and send mail
 for chunk in chunks:
