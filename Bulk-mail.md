@@ -37,7 +37,7 @@ for chunk in chunks:
     sleep(60)
 ```
 
-Some of the skills that you've learned already are used in this example, such as [email templates](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Email-templates) and [html formatted emails](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/HTML-formatted-email).
+Some of the skills that you've learned already are used in this example, such as [email templates](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Email-templates) and [chunking a distribution](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Chunking-a-distribution).
 
 ## Method 2 - Create all, then send (Two Steps)  
 
