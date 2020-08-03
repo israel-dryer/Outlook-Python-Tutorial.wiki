@@ -1,4 +1,4 @@
-If you plan on saving your emails and then sending them later, you will need to access the drafts folder. And, unless you want to send every email in your drafts folder (sometimes not a desired action) you will also need to search for the relevant drafts (I typically do this by checking the `Subject` line text).
+It's important to know how to navigate folders in Outlook. This will prove very useful when you want to perform mail searches, organize your mail into different folders, or send mail that you have saved in the drafts folder. 
 
 ## The namespace object
 
@@ -16,16 +16,29 @@ outlook = client.Dispatch('Outlook.Application')
 namespace = outlook.GetNamespace("MAPI")
 ```
 
-## Getting the drafts folder
+## Navigating folders
 
-The easiest way to access the **Drafts** folder is to get the default folder of the account that is currently logged on. You can see a [list of enumerations](https://docs.microsoft.com/en-us/office/vba/api/outlook.oldefaultfolders) that show you what codes to use for various folders. In this case, the default folder code for **Drafts** is _16_.
+There are two primary ways to access folders in Outlook... the first is with the `GetDefaultFolder` method, and the second is with indexing.
+
+**GetDefaultFolder**.  This method accepts as an argument any one of a list of [enumerations](https://docs.microsoft.com/en-us/office/vba/api/outlook.oldefaultfolders) or codes that stand for a default folder type. For example the default folder type for **drafts** is `16`, the **inbox** is `6`, etc...
 
 ```python
 # get the default drafts folder
 drafts = namespace.GetDefaultFolder(16)
+inbox = namespace.GetDefaultFolder(6)
 ```
 
-Another way of accessing the drafts folder is to explicitly index it by name... For example, if my default profile was "izzy_analytics@outlook.com", then I could access the drafts folder like so:
+Another way of accessing the drafts folder is to explicitly index it. You can index the folder in several ways... so whichever way you find more convenient or useful at the time is the one you should use. In this example, let's say that I have a a folder called "python-mail" in my inbox, and it happens to be the first of many folders in my inbox. Here are a few ways in which I can access that folder object: 
+```python
+# by name
+pyfolder = inbox.Folders['python-mail']
+
+# by index starting at zero
+pyfolder = inbox.Folders[0]
+
+# by index starting at one
+pyfolder = inbox.Folders.Item(1)
+```
 
 ```python
 # get the drafts folder by indexing
