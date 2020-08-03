@@ -8,5 +8,6 @@
 - **[Email templates](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Email-templates)**  
 - **[Sending limits](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Email-sending-limits)**  
 - **[Chunking a Distribution](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Chunking-a-distribution)**
-- **[Navigating folders](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Navigating-folders)**  
+- **[Folder management](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Folder-management)**  
+- **[Message management](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Message-management)**  
 - **[Bulk mail](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Bulk-mail)**
