@@ -27,7 +27,7 @@ message = drafts.Items.Item(2)
 
 ## Properties & Methods
 **Items Collection**
-- Items.Count : shows the number of items in a collection
+- `Items.Count` : shows the number of items in a collection
 
 **Item Object**
 The mail-item has many attributes you are already familiar with. You can find a full list in the [documentation](https://docs.microsoft.com/en-us/office/vba/api/Outlook.MailItem).
