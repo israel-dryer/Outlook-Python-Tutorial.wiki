@@ -26,9 +26,9 @@ outlook = client.Dispatch('Outlook.Application')
 # iterate through chunks and send mail
 for chunk in chunks:
     # iterate through each recipient in chunk and send mail
-    for name, email in chunk:
+    for name, address in chunk:
         message = outlook.CreateItem(0)
-        message.To = email
+        message.To = address
         message.Subject = "Your time entry is past due!"
         message.Body = template.format(name)
         message.Send()
