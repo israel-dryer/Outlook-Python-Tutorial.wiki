@@ -60,7 +60,7 @@ outlook = client.Dispatch('Outlook.Application')
 template = "{}, please submit your time as soon as possible!"
 
 # create all messages and save to drafts
-for name, email in chunk:
+for name, email in distro:
     message = outlook.CreateItem(0)
     message.To = email
     message.Subject = "Your time entry is past due!"
