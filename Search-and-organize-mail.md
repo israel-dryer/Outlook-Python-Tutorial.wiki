@@ -46,7 +46,7 @@ for message in yt_emails:
 
 The same kind of search above can be performed with the `str.startswith()` method, or the `==` operator. The `==` operator will return an exact match, however. So if you have a specific term you want to check for, then this is a good choice.
 
-I chose you search based on the *SenderEmailAddress** property, however, and of the mail properties can be used as a filter. In this next example, I'm going to use the `in` operator to look for a term within the `Body` of the email.
+I chose to search based on the *SenderEmailAddress** property, however, and of the mail properties can be used as a filter. In this next example, I'm going to use the `in` operator to look for a term within the `Body` of the email.
 
 ```python
 # filter messages with a body that includes a specific term
