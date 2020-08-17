@@ -10,4 +10,5 @@
 - **[Chunking a Distribution](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Chunking-a-distribution)**
 - **[Folder management](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Folder-management)**  
 - **[Message management](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Message-management)**  
-- **[Bulk mail](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Bulk-mail)**
+- **[Bulk mail](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Bulk-mail)**  
+- **[Search and organize mail](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Search-and-Organize-Mail)**
