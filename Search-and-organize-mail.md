@@ -46,7 +46,7 @@ for message in yt_emails:
 
 The same kind of search above can be performed with the `str.startswith()` method, or the `==` operator. The `==` operator will return an exact match, however. So if you have a specific term you want to check for, then this is a good choice.
 
-I chose to search based on the *SenderEmailAddress** property, however, and of the mail properties can be used as a filter. In this next example, I'm going to use the `in` operator to look for a term within the `Body` of the email.
+I chose to search based on the **SenderEmailAddress** property, however, any of the mail properties can be used as a filter. In this next example, I'm going to use the `in` operator to look for a term within the `Body` of the email.
 
 ```python
 # filter messages with a body that includes a specific term
@@ -63,7 +63,7 @@ for message in junk_messages:
 
 Until now, we've only performed searches within a single folder. However, often you need to perform a search in many folders, including subfolders. In this case, a recursive search is required.
 
-In the following example, I'm using a recursive search function to check a folder for messages that match the search term. I'm then checking to see if there are subfolders. If there are, then I'm calling the same function on each of those subfolders. When all checks have been made, and the function is returned, I will have accumulated the results from the search of all folders.
+In the following example, I'm using a recursive search function to check a folder for messages that match the search term. I'm then checking to see if there are subfolders. If so, I call the same function on each of those subfolders. When all checks have been made, and the function is returned, I will have accumulated the results from the search of all folders.
 
 ```python
 def mail_body_search(term, folder): 
@@ -81,7 +81,7 @@ def mail_body_search(term, folder):
     return relevant_messages
 ```
 
-Now that the function has been created, I can use it to move all message that contain the term **python** into a folder for my python messages. Because I want to search ALL folders, *including* the inbox, I'm going to use the `namespace` object as the starting folder... which represents my account.
+Now that the function has been created, I can use it to move all messages that contain the term **python** into a folder for my python messages. Because I want to search ALL folders, *including* the inbox, I'm going to use the `namespace` object as the starting folder... which represents my account.
 
 ```python
 # create a folder for python messages
