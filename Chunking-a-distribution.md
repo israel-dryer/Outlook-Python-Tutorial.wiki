@@ -31,11 +31,16 @@ for _ in range(0, len(distro), 500):
 ```
 
 Now that we have the chunks, or batches, we can send our messages.
-```python
-for recipient in chunk_list:
-    
 
->>>> to be continued
+```python
+for recipients in chunk_list:
+    message = outlook.CreateItem(0)
+    message.To = ";".join(recipients)
+    message.Subject = "Missing time alert!"
+    message.Body = "Please submit your time as soon as possible!"
+    message.Send()
 ```
+
+The **recipients** in the example above are lists of email addresses in a chunk. These email addresses are joined together with a semicolon using the `str.join` method.
 
 
