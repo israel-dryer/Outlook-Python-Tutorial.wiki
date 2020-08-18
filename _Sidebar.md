@@ -11,4 +11,5 @@
 - **[Folder management](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Folder-management)**  
 - **[Message management](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Message-management)**  
 - **[Bulk mail](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Bulk-mail)**  
-- **[Search and organize mail](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Search-and-Organize-Mail)**
+- **[Search and organize mail](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Search-and-Organize-Mail)**  
+- **[Copy and paste Excel table to Outlook](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Copy-&-paste-Excel-table-to-Outlook)**
