@@ -8,7 +8,7 @@ Before we get started, you'll need to make sure you install the [pillow](https:/
 ```
 pip install pillow
 ```
-
+## Copy the Excel range
 Next, we'll import the required libraries, start an instance of Excel, and copy the target range.
 ```python
 import os
@@ -43,6 +43,7 @@ copyrange.CopyPicture(Appearance=1, Format=2)
 # grab the saved image from the clipboard and save to working directory
 ImageGrab.grabclipboard().save('paste.png')
 ```
+## Insert image into Outlook email
 Now that we have the range copied as an image, we can create the email message. There are many ways of accomplishing this task, but the easiest method is by inserting the image into an HTML formatted email.
 
 ```python
