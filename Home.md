@@ -16,6 +16,7 @@ Welcome to a series of tutorials on how to get the most out of Microsoft Outlook
             <li><a href="https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Message-management">Message management</a></li>
             <li><a href="https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Bulk-mail">Bulk mail</a></li>      
             <li><a href="https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Search-and-Organize-Mail">Search and organize mail</a></li>
+            <li><a href="https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Copy-&-paste-Excel-table-to-Outlook">Insert Excel table into Outlook</a></li>
         </ul></b>
     </td>
     <td>
