@@ -50,7 +50,8 @@ Now that we have the range copied as an image, we can create the email message. 
 # get the path of the current working directory and create image path
 image_path = os.getcwd() + '\\paste.png'
 
-# create a html body template and set the **src** property with `{}` so that we can use python string formatting to insert a variable
+# create a html body template and set the **src** property with `{}` so that we can use
+# python string formatting to insert a variable
 html_body = """
     <div>
           Please review the following report and response with your feedback.
