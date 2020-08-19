@@ -69,7 +69,7 @@ message = outlook.CreateItem(0)
 
 # set the message properties
 message.To = someone@email.com
-message.Subject = 'Please review!
+message.Subject = 'Please review!'
 message.HTMLBody = html_body.format(image_path)
 
 # display the message to review
