@@ -13,7 +13,7 @@ Next, we'll import the required libraries, start an instance of Excel, and copy 
 ```python
 import os
 import win32com.client as client
-from PIL import GetImageGrab
+from PIL import ImageGrab
 
 # make sure you use either a raw string OR escape characters for the backslash. 
 # You CANNOT use forward slash format with `win32com`.
