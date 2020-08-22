@@ -68,7 +68,11 @@ In the following example, I'm using a recursive search function to check a folde
 ```python
 def mail_body_search(term, folder): 
     """Recursively search all folders for email containing the search term"""
-    relevant_messages = [message for message in folder.Items if term in message.Body.lower()]
+    try:
+        relevant_messages = [message for message in folder.Items if term in message.Body.lower()]
+    except AttributeError:
+        # not items in the current folder
+        relevant_messages = []
 
     # check for subfolders (base case)
     subfolder_count = folder.Folders.Count
