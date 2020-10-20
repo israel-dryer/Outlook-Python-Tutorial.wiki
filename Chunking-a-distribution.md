@@ -25,7 +25,7 @@ I now have a list of 1,567 recipients that I need to break into chunks of 500...
 chunk_list = []
 
 # increment in spans of 500, then append to chunk list
-for _ in range(0, len(distro), 500):
+for x in range(0, len(distro), 500):
     chunk = distro[x:x+500]
     chunk_list.append(chunk)
 ```
