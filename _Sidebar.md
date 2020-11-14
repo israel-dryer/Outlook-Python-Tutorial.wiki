@@ -14,3 +14,4 @@
 - **[Search and organize mail](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Search-and-Organize-Mail)**  
 - **[Insert Excel table into Outlook](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Copy-&-paste-Excel-table-to-Outlook)**  
 - **[Send mail from another account](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Send-mail-from-another-account)**
+- **[Download email attachments](https://github.com/israel-dryer/Outlook-Python-Tutorial/wiki/Download-email-attachments)**
